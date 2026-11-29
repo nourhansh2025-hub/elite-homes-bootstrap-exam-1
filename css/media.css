@@ -1,0 +1,96 @@
+
+
+
+    @media screen and (max-width: 991px) {
+    #Home {
+        height: auto !important;
+        min-height: 100vh;
+        padding: 90px 15px 50px;
+        gap: 25px !important;
+    }
+       #Home form {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+     .mega-menu {
+        width: 95%!important;
+        margin-left: 0 !important;
+        min-height:auto ;
+        max-height: 80vh;
+        overflow-y: auto;
+    } 
+
+
+    .Featured .card {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+   
+       #services .header-img {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    #services .head-img img {
+        width: 100%;
+        height: auto;
+    }
+    .header-btn{
+        margin-top: 75px!important;
+    }
+        #services .success,
+    #services .sell {
+        padding: 8px !important;
+    }
+    #Testimonials {
+        min-height: 750px;
+        overflow: hidden;}
+        #Testimonials .carousel{
+            width: 100%;
+        }
+  #FAQ .faq-container{
+    width: 100%!important;
+
+
+  }
+  #Contact{
+    padding: 70px 0!important;
+  }
+  #Contact .inner{
+    width: 100%!important;
+  }
+ 
+.connect-icon::after,.my-contact::after,#Contact::after,#Contact::before{
+    visibility: hidden;
+}
+#Contact .info{
+    align-self:flex-start !important;
+}
+  }
+ 
+
+@media screen and (max-width: 767px) {
+     #servicesTab{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #servicesTab .nav-item{
+        width: 50%;
+    }
+ 
+    #Contact .contact1,
+    #Contact .contact2,
+    #Contact .contact3,
+    #Contact .contact4 
+    {
+        width: 100%!important;
+    }
+    .footer-contact{
+    flex-direction: column!important;
+    gap: 15px;
+
+}
+
+    }

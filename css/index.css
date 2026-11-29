@@ -1,0 +1,551 @@
+body{
+    font-family: 'Exo', sans-serif;
+}
+:root{
+    --main-color:#7C3AF0;
+}
+html{
+    scroll-padding-top: 50px;
+}
+.text-color{
+    color: var(--main-color);
+}
+.bg-color{
+    background-color: var(--main-color);
+}
+.border-color{
+    border-color: var(--main-color)!important;
+}
+.my-bg{
+    background-color: #F3E8FF;
+}
+a{
+    text-decoration: none;
+}
+ul,li{
+    list-style: none;
+}
+.nav-border{
+    border-color: #E9D4FF!important;
+}
+.my-bg2{
+    background-color: #DBFCE7!important;
+}
+
+.text{
+    color: #DDD6FF;
+}
+.fw-900{
+    font-weight: 900;
+}
+.fs-12{
+    font-size: 12px;
+}
+span ,#Contact label{
+    font-size: 14px;
+}
+.red{
+    color: red;
+}
+/* -----------------------------------------navbar-------------------------------------------------- */
+ .navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: var(--main-color);
+}
+.nav-link:hover{
+    color: var(--main-color);
+}
+
+ .navbar-nav .nav-link{
+    position: relative;
+ }
+ .navbar-nav .nav-link::before{ 
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--main-color);
+    transition: width .3s;
+ }
+ .navbar-nav .nav-link:hover::before{ 
+    width: 100%;
+ }
+
+
+.navbar-nav .nav-link.active::before{
+    width: 100%;
+
+}
+
+
+.place img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+border-radius: 8px;
+
+} 
+.place{
+    transition: border .3s;
+}
+.place:hover{
+    border: 1px  white;
+    background-color: #F9FAFB;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.caption{
+    transform: translateY(-10px);
+}
+
+ .inner h3 {
+    color: black;
+    white-space: nowrap;
+}
+ .caption p ,.caption span{
+   
+        white-space: nowrap;
+
+}
+ 
+.dropdown p , .dropdown span{
+    font-size: 14px;
+} 
+.propertyType{
+    transition: hover .3s;
+}
+.propertyType span{
+    font-size: 16px;
+}
+.propertyType span:hover{
+    color: var(--main-color)!important;
+
+}
+
+
+.my-icon,.sec3,.day,.resource-learn{
+    color:#00A63E ;
+    
+}
+.mega-menu{
+
+    width: 1200px;
+    min-height: 600px;
+    margin-left: -800px;
+  
+}
+
+.country2::after{
+ background-color: #5C419A;        
+
+}
+.country1::after{
+    background-color: #7C3AF0;
+}
+.country3::after{
+    background-color: #6C3E89;
+}.country1 .num,.country2 .num ,.country3 .num{
+color:oklch(0.894 0.057 293.283);
+}
+.country1 img,.country2 img ,.country3 img{
+    width: 250px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.country1::after,.country2::after,.country3::after{
+    content: "";
+    inset: 0;
+    border-radius: 15px;
+    opacity: .7;
+    position: absolute;
+    transition: all .3s;
+    
+
+}
+
+.country1:hover::after {
+    background-color: #8d5cff;
+    cursor: pointer;
+}
+
+.country2:hover::after {
+    background-color: #7659b5;
+    cursor: pointer;
+}
+
+.country3:hover::after {
+    background-color: #80509c;
+    cursor: pointer;
+}
+.dropdown h4{
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.card1,.card2,.card3{
+    transition: all .3s;
+}
+.card1:hover ,.card3:hover ,.card2:hover{
+    cursor: pointer;
+}
+
+ .card1:hover h4,.card3:hover h4{
+    
+        color: var(--main-color)!important;
+ }
+ .card2:hover{
+    color: #00A63E;
+ }
+ .card1:hover .learn, .card2:hover .learn,.card3:hover .learn{
+    
+        transform: translateX(7px)!important;
+ }
+ 
+ .card1::after ,.card2::after,.card3::after{
+    position: absolute;
+    content: "";
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    top: -50px;
+    right: -50px;
+ }
+.card1::after,.card3::after{
+        background-color: #F5F3FF;
+
+}
+.card2::after{
+    background-color: #F2FEF6;
+}
+
+
+
+/* ///////////////n///////////////////////////// */
+
+/* /////////////////////////////////////////////////////////////////////////////////////////// */
+header{
+    height: 100vh;
+    background-image: linear-gradient(to right, #4d179acc, #59168bcc),url(../images/hero-bg-img.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.icon{
+    transform: translateY(-50%);
+}
+ form{
+      max-width: 60% !important;
+ }
+ form label{
+    font-size: 14px;
+ }
+ 
+
+.form-control:focus {
+    border-color:#7C00DF;
+    box-shadow: none;
+}
+.form-control:hover{
+    border-color: var(--main-color);
+}
+ .header-btn:hover{
+    background-color: #7C00DF;
+ }
+/* ///////////////////////////////////////////// */
+
+.Collection .premium::after{
+position:absolute;
+content: "";
+top: 50%;
+width: 50px;
+height: 2px;
+background-image: linear-gradient(to left,transparent,var(--main-color));
+left: 100%;
+margin-left: 15px;
+}
+.Collection  .premium::before{
+ position:absolute;
+content: "";
+top: 50%;
+width: 50px;
+height: 2px;
+background-image: linear-gradient(to right,transparent,var(--main-color));
+right: 100%;
+margin-right: 15px;   
+}
+.properties{
+    background: linear-gradient(90deg,var(--main-color),var(--main-color),var(--main-color), #B86ABA,#CB7D97,#D7857E, #FA9800,#F5E2D5, #FA9800);
+    background-clip: text;
+    color: transparent;
+}
+.client-img  img{
+    width: 40px;
+    height: 40px;
+    border: 2px solid;
+    border-radius: 50%;
+}
+.card-body{
+padding: 15px;
+}
+.card{
+    border: 2px solid white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.card-img-top{
+height: 240px;
+width: 100%;
+object-fit: cover;
+}
+
+.card .avater{
+    transition: transform .3s;
+}
+.card:hover .avater{
+    transform: scale(1.05);
+    
+}
+.avater{
+    cursor: pointer;
+}
+.heart:hover i{
+color: red;
+}
+.badge2{
+    background-color: #00A63E;
+}
+.badge3{
+    background-color: #E17100;
+}
+.sec1-btn{
+    transition: all .3s;
+    color: var(--main-color)!important;
+}
+.sec1-btn:hover{
+    background-color: #DDD6FF;
+}
+.Featured {
+    background-color: #F9FAFB;
+}
+/* //////////////////////////section1 end///////////////////////////////////////////// */
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: var(--main-color)!important;
+    background-color: #E9D4FF;
+}
+
+.header-img{
+    width: fit-content;
+    overflow: hidden;
+    
+}
+.head-img img{
+    width: 60%;
+    height: auto;
+}
+.head-img img{
+    width: 600px!important;
+    height: 400px!important;
+    object-fit: cover;
+}
+.success{
+width: fit-content;
+bottom: -30px;
+left: -10px;
+}
+.sell{
+    width: fit-content;
+    bottom: -30px;
+    right:  10px;
+}
+.sec3-btn{
+    background-color: #00A63E;
+}
+.sec3-btn:hover{
+    background-color: #36ce6e!important;
+}
+.invest{
+    background-color: #FEF9C2;
+    color: #D08700;
+}
+.invest-num{
+    color:#D08700 ;
+}
+.invest-btn{
+    background-color:#D08700 ;
+}
+.invest-btn:hover{
+    background-color: #A65F00;
+}
+.commercial{
+    background-color:#E0E7FF ;
+    color:#4F39F6 ;
+}
+.commercial-num{
+    color: #4F39F6;
+}
+.commercial-btn{
+background-color: #4F39F6;
+}
+.commercial-btn:hover{
+background-color: #432DD7;
+}
+/* ///////////////////////////////////////////sec2 end///////////////////////////////////// */
+.text{
+    color: #DDD6FF;
+}
+#Testimonials{
+    background-color: #57168D;
+    height: 100vh;
+}
+ .carousel-indicators{
+    position: static;
+}
+
+    .carousel-indicators button{
+    width: 15px!important;
+    height: 15px!important;
+    border-radius: 50%!important;
+} 
+
+ .carousel-item{
+    max-width: 2000px;
+    min-height: 370px;
+ }
+.accordion-button:hover ,.accordion-button:focus{
+    background-color: #fff;
+    box-shadow: none;
+}
+
+
+/* ///////////////////////////////////////////////////////////////////////////////// */
+.contact2 .icon-c2{
+    background-color: #A333FF;
+}
+#Contact h3{
+    font-size: 18px;
+}
+.contact4 .icon-c2{
+    background-color: #564AFB;
+}
+.contact3 .icon-c2{
+background-image: linear-gradient(to right , #E556DB,#F89146);
+}
+ .c3{
+    color: #E60076;
+}
+.c2{
+    color: #564AFB;
+}
+.contact1,.contact2,.contact3,.contact4{
+    transition: transform .3s;
+}
+.contact1:hover{
+    border-color: #E5DDFF !important;
+}
+.contact2:hover{
+    border-color:#A333FF  !important;
+}
+.contact3:hover{
+    border-color:#E60076  !important;
+}
+.contact4:hover{
+    border-color: #564AFB !important;
+}
+.contact1:hover ,.contact2:hover,.contact3:hover,.contact4:hover{
+    transform: translateY(-8px);
+}
+.icon-c2 {
+    transition: transform .3s;
+}
+.contact1:hover .icon-c2 ,.contact2:hover .icon-c2,.contact3:hover .icon-c2,.contact4:hover .icon-c2{
+    transform: scale(1.05);
+}
+.contact-border{
+    background-color: #F4F6F7;
+}
+.contact-card{
+    background-color: #8C1CFC;
+}
+.contact-card:hover span{
+transform: scale(1.05);
+background-color:#7659b5;
+}
+.end-btn{
+    transition: all .3s;
+}
+.end-btn:hover{
+    background-color: var(--main-color);
+    transform: translateY(-8px);
+}
+#Contact{
+overflow: hidden;
+background: 100vh;
+padding: 150px;
+}
+#Contact::before{
+    position: absolute;
+    content: "";
+    background-color:#E9D4FF ;
+    top: -50px;
+    right: -50px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+#Contact::after{
+ position: absolute;
+    content: "";
+    background-color:#E9D4FF ;
+    bottom: -80px;
+    left: -50px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+.connect-icon::after{
+    position: absolute;
+    content: "";
+    width: 70px;
+    height: 70px;
+    bottom: -130px;
+    left: -80px;
+    border-radius: 50%;
+    border: 5px solid #d1cbf4;
+    z-index: 999;
+}
+.my-contact::after{
+    position: absolute;
+    content: "";
+    width: 70px;
+    height: 70px;
+    bottom: 220px;
+    right:  0px;
+    border-radius: 50%;
+    border: 5px solid #d1cbf4;
+    z-index: 999;
+}
+.connect-icon  li:hover span {
+    transform: scale(1.1);
+    background-color: #7659b5 !important;
+    cursor: pointer;
+}
+.connect-icon  li span{
+    transition: all .3s;
+}
+
+ /* //////////////////////////////////// */
+ footer{
+    background-image: linear-gradient(to right,#501796 80%,#59168C 20%);
+ }
+  footer ul li span{
+    transition: all .3s;
+ }
+ footer ul li:hover span{
+    transform: scale(1.1);
+    background-color: #7659b5;
+    cursor: pointer;
+ }
+
